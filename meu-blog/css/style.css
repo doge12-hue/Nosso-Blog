@@ -1,0 +1,200 @@
+/*Reset*/
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #eeeeee;
+}
+
+/*Header*/
+
+header {
+  background: #358847;
+  color: white;
+
+  padding: 15px 30px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  position: absolute;
+  width: 100%;
+
+  z-index: 1000;
+
+  box-sizing: border-box;
+}
+
+nav a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/*Banner / Carrossel*/
+
+.banner {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/*Bootstrap Carousel*/
+
+.carousel,
+.carousel-inner,
+.carousel-item {
+  height: 100vh;
+}
+
+/*Imagens*/
+
+.carousel-item img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+
+  opacity: 0.5;
+}
+
+/*Camada escura*/
+
+.overlay {
+  position: absolute;
+
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 100%;
+
+  background: rgba(0,0,0,0.5);
+
+  z-index: 1;
+}
+
+/*Texto do banner*/
+
+.banner-content {
+  position: absolute;
+
+  top: 50%;
+  left: 50%;
+
+  transform: translate(-50%, -50%);
+
+  text-align: center;
+
+  color: white;
+
+  z-index: 2;
+
+  width: 80%;
+}
+
+.banner-content h2 {
+  font-size: 4rem;
+  margin-bottom: 20px;
+}
+
+.banner-content p {
+  font-size: 1.5rem;
+}
+
+/*MAIN*/
+
+main {
+  display: flex;
+
+  gap: 20px;
+
+  padding: 40px;
+
+  background: #eeeeee;
+}
+
+/*Posts*/
+
+.posts {
+  width: 70%;
+}
+
+article {
+  background: white;
+
+  padding: 20px;
+
+  margin-bottom: 20px;
+
+  border-radius: 10px;
+
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+article a {
+  color: #358847;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/*SideBar*/
+
+aside {
+  width: 30%;
+
+  background: white;
+
+  padding: 20px;
+
+  border-radius: 10px;
+
+  height: fit-content;
+
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/*Footer*/
+
+footer {
+  text-align: center;
+
+  padding: 15px;
+
+  background: #358847;
+
+  color: white;
+}
+
+/*Responsividade*/
+
+@media (max-width: 768px) {
+
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  nav {
+    margin-top: 10px;
+  }
+
+  main {
+    flex-direction: column;
+  }
+
+  .posts,
+  aside {
+    width: 100%;
+  }
+
+  .banner-content h2 {
+    font-size: 2.5rem;
+  }
+
+  .banner-content p {
+    font-size: 1rem;
+  }
+}
